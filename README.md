@@ -1,0 +1,1 @@
+This project describes the architecture of a minimal system based on the Simple RISC core processor. The system is designed to be implemented on an FPGA development board and allows for program loading and data extraction via a Host PC.
