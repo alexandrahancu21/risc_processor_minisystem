@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="test_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="ipif_pkg" />
+            <top_module name="lib_pkg" />
+            <top_module name="test" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="21,305.956779 us"></ZoomStartTime>
+      <ZoomEndTime time="22,191.501077 us"></ZoomEndTime>
+      <Cursor1Time time="18,293.325000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="188"></NameColumnWidth>
+      <ValueColumnWidth column_width="74"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="25" />
+   <wvobject fp_name="/test/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/rx_0" type="logic">
+      <obj_property name="ElementShortName">rx_0</obj_property>
+      <obj_property name="ObjectShortName">rx_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/tx_0" type="logic">
+      <obj_property name="ElementShortName">tx_0</obj_property>
+      <obj_property name="ObjectShortName">tx_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/AWADDR" type="array">
+      <obj_property name="ElementShortName">AWADDR[3:0]</obj_property>
+      <obj_property name="ObjectShortName">AWADDR[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/AWVALID" type="logic">
+      <obj_property name="ElementShortName">AWVALID</obj_property>
+      <obj_property name="ObjectShortName">AWVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/AWREADY" type="logic">
+      <obj_property name="ElementShortName">AWREADY</obj_property>
+      <obj_property name="ObjectShortName">AWREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/WDATA" type="array">
+      <obj_property name="ElementShortName">WDATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WDATA[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/WVALID" type="logic">
+      <obj_property name="ElementShortName">WVALID</obj_property>
+      <obj_property name="ObjectShortName">WVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/WREADY" type="logic">
+      <obj_property name="ElementShortName">WREADY</obj_property>
+      <obj_property name="ObjectShortName">WREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/BRESP" type="array">
+      <obj_property name="ElementShortName">BRESP[1:0]</obj_property>
+      <obj_property name="ObjectShortName">BRESP[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/BVALID" type="logic">
+      <obj_property name="ElementShortName">BVALID</obj_property>
+      <obj_property name="ObjectShortName">BVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/BREADY" type="logic">
+      <obj_property name="ElementShortName">BREADY</obj_property>
+      <obj_property name="ObjectShortName">BREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/ARADDR" type="array">
+      <obj_property name="ElementShortName">ARADDR[3:0]</obj_property>
+      <obj_property name="ObjectShortName">ARADDR[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/ARVALID" type="logic">
+      <obj_property name="ElementShortName">ARVALID</obj_property>
+      <obj_property name="ObjectShortName">ARVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/ARREADY" type="logic">
+      <obj_property name="ElementShortName">ARREADY</obj_property>
+      <obj_property name="ObjectShortName">ARREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/RDATA" type="array">
+      <obj_property name="ElementShortName">RDATA[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RDATA[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/RVALID" type="logic">
+      <obj_property name="ElementShortName">RVALID</obj_property>
+      <obj_property name="ObjectShortName">RVALID</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl/RREADY" type="logic">
+      <obj_property name="ElementShortName">RREADY</obj_property>
+      <obj_property name="ObjectShortName">RREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl_risc_reset" type="logic">
+      <obj_property name="ElementShortName">MemCtrl_risc_reset</obj_property>
+      <obj_property name="ObjectShortName">MemCtrl_risc_reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl_risc_start" type="logic">
+      <obj_property name="ElementShortName">MemCtrl_risc_start</obj_property>
+      <obj_property name="ObjectShortName">MemCtrl_risc_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl_risc_stop" type="logic">
+      <obj_property name="ElementShortName">MemCtrl_risc_stop</obj_property>
+      <obj_property name="ObjectShortName">MemCtrl_risc_stop</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/seq_core_0/inst/pc" type="array">
+      <obj_property name="ElementShortName">pc[9:0]</obj_property>
+      <obj_property name="ObjectShortName">pc[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/tx_0" type="logic">
+      <obj_property name="ElementShortName">tx_0</obj_property>
+      <obj_property name="ObjectShortName">tx_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test/dut/memctrl_i/MemCtrl_bram_en" type="logic">
+      <obj_property name="ElementShortName">MemCtrl_bram_en</obj_property>
+      <obj_property name="ObjectShortName">MemCtrl_bram_en</obj_property>
+   </wvobject>
+</wave_config>
